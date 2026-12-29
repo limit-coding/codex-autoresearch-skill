@@ -1,0 +1,4 @@
+interface:
+  display_name: "Autoresearch"
+  short_description: "Plan and manage parallel GPU research agents"
+  default_prompt: "Use $autoresearch to preview a two-GPU Codex experiment in this project without launching it."
